@@ -1,0 +1,4 @@
+Java is fun. Java is powerful.
+Python is also fun. Java and Python are popular.
+Learning Java and Python can be enjoyable.
+Programming in Java and Python is fun.
